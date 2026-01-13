@@ -13,6 +13,7 @@ scikit-learn = "==0.23.2"
 matplotlib = "==3.3.1"
 seaborn = "==0.10.1"
 lxml = "==4.5.2"
+yfinance = "*"
 
 [requires]
 python_version = "3.8"
